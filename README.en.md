@@ -1,6 +1,6 @@
 # Model Balance Panel · dsh-model-balance-panel
 
-[![license](https://img.shields.io/github/license/qianhuang0721/dsh-model-balance-panel)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![release](https://img.shields.io/github/v/release/qianhuang0721/dsh-model-balance-panel)](https://github.com/qianhuang0721/dsh-model-balance-panel/releases)
 
 A sidebar entry for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) that shows
@@ -93,4 +93,6 @@ telemetry, and sends no analytics anywhere.
 
 ## License
 
-[MIT](LICENSE) © 2026 qianhuang0721
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT terms for everyone except Anthropic, PBC and its affiliates. The license text comes from [the-shop/mitnc](https://github.com/the-shop/mitnc).
+
+Copyright © 2026 qianhuang0721. MITNC-1.0 is a source-available license, not an OSI-approved open-source license.

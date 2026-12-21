@@ -1,6 +1,6 @@
 # 模型余额面板 · dsh-model-balance-panel
 
-[![license](https://img.shields.io/github/license/qianhuang0721/dsh-model-balance-panel)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![release](https://img.shields.io/github/v/release/qianhuang0721/dsh-model-balance-panel)](https://github.com/qianhuang0721/dsh-model-balance-panel/releases)
 [![dsh](https://img.shields.io/badge/dsh-%E2%89%A50.2.1--rc.3-2563eb)](https://github.com/qianhuang0721/dsh-model-balance-panel)
 
@@ -136,4 +136,6 @@ node --check index.js && node --check client.js
 
 ## License
 
-[MIT](LICENSE) © 2026 qianhuang0721
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)：在 MIT 条款基础上，排除 Anthropic, PBC 及其关联方。许可证正文来自 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
+
+Copyright © 2026 qianhuang0721。MITNC-1.0 属于 source-available 许可，不是 OSI 认可的开源许可。

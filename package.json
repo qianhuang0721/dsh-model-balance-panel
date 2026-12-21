@@ -4,7 +4,7 @@
   "description": "在 DSH 左侧栏显示已配置模型的账户余额，以及 5 小时 / 周 / 月额度。Model balance and quota panel for the DeepSeek Harness sidebar.",
   "type": "module",
   "icon": "icon.svg",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": {
     "name": "qianhuang0721",
     "url": "https://github.com/qianhuang0721"
