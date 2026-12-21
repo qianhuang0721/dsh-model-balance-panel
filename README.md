@@ -139,3 +139,5 @@ node --check index.js && node --check client.js
 本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)：在 MIT 条款基础上，排除 Anthropic, PBC 及其关联方。许可证正文来自 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
 
 Copyright © 2026 qianhuang0721。MITNC-1.0 属于 source-available 许可，不是 OSI 认可的开源许可。
+
+已发布的 v0.1.0 / v0.1.1 快照仍适用其发布时的 MIT 许可。

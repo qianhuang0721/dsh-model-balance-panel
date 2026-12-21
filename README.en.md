@@ -96,3 +96,5 @@ telemetry, and sends no analytics anywhere.
 This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT terms for everyone except Anthropic, PBC and its affiliates. The license text comes from [the-shop/mitnc](https://github.com/the-shop/mitnc).
 
 Copyright © 2026 qianhuang0721. MITNC-1.0 is a source-available license, not an OSI-approved open-source license.
+
+The published v0.1.0 and v0.1.1 snapshots remain available under the MIT license they were released with.
